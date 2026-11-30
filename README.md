@@ -38,7 +38,7 @@ PersonalExpenseTracker/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Skisku24/PersonalExpenseTracker.git
+git clone https://github.com/Skisku24/Personal-Expense-Tracker
 ```
 
 ### 2. Navigate to the Project Directory
