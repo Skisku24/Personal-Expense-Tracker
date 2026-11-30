@@ -1,0 +1,5 @@
+ID,Date,Type,Category,Amount,Description
+100,2026-11-16,Income,Salary,15000.0,Monthly Salary
+101,2026-11-17,Expense,Food,200,Lunch
+102,2026-11-23,Expense,transport,30.0,Bus Ticket
+103,2026-11-24,Expense,Travel,286.0,Travel
