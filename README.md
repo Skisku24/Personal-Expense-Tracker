@@ -44,7 +44,7 @@ git clone https://github.com/Skisku24/Personal-Expense-Tracker
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd PersonalExpenseTracker
+cd Personal-Expense-Tracker
 ```
 
 ### 3. Run the Application
